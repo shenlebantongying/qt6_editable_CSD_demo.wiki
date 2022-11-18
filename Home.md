@@ -1,0 +1,1 @@
+https://gitlab.com/slbtty/Qt6_CSD_DEMO/-/issues/1
